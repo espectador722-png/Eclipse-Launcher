@@ -1,9 +1,9 @@
 {
-  "launcher_version": "1.7.0",
+  "launcher_version": "1.8.0",
   "launcher_asset_name": "Eclipse Launcher.zip",
-  "launcher_sha256": "1696efc9a4adbe0ed165230a2b2e17bb517a60ac78cf99aa008ee733ff9f1f54",
-  "changelog": "Novedades: Eclipse Automation suma la cuenta de Cyploid (publica sus propios juegos); en Listos se ve si cada juego se puede subir a MediaFire o por qué no, sus líneas en inglés y los links si ya está subido; nueva pestaña Mods con los mods que faltan instalar; adornos navideños con interruptor en Configuración.",
+  "launcher_sha256": "5cc59b0dd8fd237d4fd5027c99015284f22884a8be195cbae4b97db318eb8f38",
+  "changelog": "Novedades: Eclipse Mods mejorado: foto, tamaño y filtro por tipo en BeamNG; instala varios zips a la vez o arrastrándolos; notas y enlaces por mod; botón Jugar y Actualizar todo (Pro); ficha nueva con el estado de tus mods. Arreglos: cerrar el gestor ya no pierde los cambios sin aplicar, abre en el último juego usado y restaurar en BeamNG es más seguro.",
   "min_launcher_version": "1.1.21",
   "launcher_setup_asset_name": "EclipseLauncher_Setup.exe",
-  "launcher_setup_sha256": "94988ec393122917a62a6f2a579ae017935891863edbb14d32109cadf3ccb609"
+  "launcher_setup_sha256": "7d2694ad853913c08d8af35b5c0179eed8771fc0536146a90b60611fe6b27f7d"
 }
