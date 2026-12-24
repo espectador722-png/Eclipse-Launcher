@@ -1,9 +1,9 @@
 {
-  "launcher_version": "1.9.0",
+  "launcher_version": "1.10.0",
   "launcher_asset_name": "Eclipse Launcher.zip",
-  "launcher_sha256": "5e7e33adeba7551ecb28220dc2a2c2897c77155879f983b87858728e5306653a",
-  "changelog": "Novedades: aspecto nuevo con fondo propio por app y transiciones; página de Inicio con todas tus apps; fichas de Eclipse Studio y Eclipse Browser; Eclipse Mods rediseñado, con miniaturas, resumen antes de aplicar y descarga de los mods que faltan en RimWorld (Pro); Verificar comprueba que los archivos del Launcher son los originales; Diagnóstico para copiar si algo falla. Mejoras: menos consumo en reposo y manejo con teclado. Arreglos: activar y desactivar mods de BeamNG es más seguro.",
+  "launcher_sha256": "58fdc6180f375dbab10dfe9b5eb62584f7ee2f7a54ab76659d9feae13ec4c73b",
+  "changelog": "Novedades: Eclipse Mods descarga mods del Workshop de cualquier juego de Steam que lo permita sin cuenta (Pro): pegas los enlaces y el Launcher detecta de qué juego es cada mod, lo instala o lo guarda en la carpeta que elijas. Si Steam pide una cuenta, te lo dice y ofrece abrir el mod en Steam. Arreglos: las descargas del Workshop dejaban de funcionar después de la primera.",
   "min_launcher_version": "1.1.21",
   "launcher_setup_asset_name": "EclipseLauncher_Setup.exe",
-  "launcher_setup_sha256": "81094ff6b0bd0e7930fc0c1bf63079ded9370b36851122f259114c1aeffb6b28"
+  "launcher_setup_sha256": "2a70f0ae4612dcf200bfdb3420a5310bb2b1e2a41393b6e137bdf1e205214cbb"
 }
