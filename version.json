@@ -1,9 +1,9 @@
 {
-  "launcher_version": "1.8.0",
+  "launcher_version": "1.9.0",
   "launcher_asset_name": "Eclipse Launcher.zip",
-  "launcher_sha256": "5cc59b0dd8fd237d4fd5027c99015284f22884a8be195cbae4b97db318eb8f38",
-  "changelog": "Novedades: Eclipse Mods mejorado: foto, tamaño y filtro por tipo en BeamNG; instala varios zips a la vez o arrastrándolos; notas y enlaces por mod; botón Jugar y Actualizar todo (Pro); ficha nueva con el estado de tus mods. Arreglos: cerrar el gestor ya no pierde los cambios sin aplicar, abre en el último juego usado y restaurar en BeamNG es más seguro.",
+  "launcher_sha256": "5e7e33adeba7551ecb28220dc2a2c2897c77155879f983b87858728e5306653a",
+  "changelog": "Novedades: aspecto nuevo con fondo propio por app y transiciones; página de Inicio con todas tus apps; fichas de Eclipse Studio y Eclipse Browser; Eclipse Mods rediseñado, con miniaturas, resumen antes de aplicar y descarga de los mods que faltan en RimWorld (Pro); Verificar comprueba que los archivos del Launcher son los originales; Diagnóstico para copiar si algo falla. Mejoras: menos consumo en reposo y manejo con teclado. Arreglos: activar y desactivar mods de BeamNG es más seguro.",
   "min_launcher_version": "1.1.21",
   "launcher_setup_asset_name": "EclipseLauncher_Setup.exe",
-  "launcher_setup_sha256": "7d2694ad853913c08d8af35b5c0179eed8771fc0536146a90b60611fe6b27f7d"
+  "launcher_setup_sha256": "81094ff6b0bd0e7930fc0c1bf63079ded9370b36851122f259114c1aeffb6b28"
 }
