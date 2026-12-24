@@ -1,9 +1,9 @@
 {
-  "launcher_version": "1.10.0",
+  "launcher_version": "1.11.0",
   "launcher_asset_name": "Eclipse Launcher.zip",
-  "launcher_sha256": "58fdc6180f375dbab10dfe9b5eb62584f7ee2f7a54ab76659d9feae13ec4c73b",
-  "changelog": "Novedades: Eclipse Mods descarga mods del Workshop de cualquier juego de Steam que lo permita sin cuenta (Pro): pegas los enlaces y el Launcher detecta de qué juego es cada mod, lo instala o lo guarda en la carpeta que elijas. Si Steam pide una cuenta, te lo dice y ofrece abrir el mod en Steam. Arreglos: las descargas del Workshop dejaban de funcionar después de la primera.",
+  "launcher_sha256": "ba13d149c1d155f40860145224560e42ebc737ffe1f7e4d3b1975c0066a4a7a6",
+  "changelog": "• Eclipse Automation ya aparece para todos. Al abrirla pide usuario y contraseña.\n• Ya no hace falta el código de acceso: se quitó de Ajustes.\n• Correcciones menores en Eclipse Mods.",
   "min_launcher_version": "1.1.21",
   "launcher_setup_asset_name": "EclipseLauncher_Setup.exe",
-  "launcher_setup_sha256": "2a70f0ae4612dcf200bfdb3420a5310bb2b1e2a41393b6e137bdf1e205214cbb"
+  "launcher_setup_sha256": "7f3f057f8041c979483a4bf253032458a967e4db4323094f7704679349e5c177"
 }
